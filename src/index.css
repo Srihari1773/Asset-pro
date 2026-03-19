@@ -1,0 +1,101 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+.form-check-input{
+  width: 25px;
+  height: 25px;
+  margin-right: 6px;
+}
+.form-check-label{
+  line-height: 30px;
+}
+.customcard:hover, .taskItem:hover{  
+  background-color: #f0f0f0;
+  cursor: pointer;
+  transition: 'background-color 0.3s', 
+} 
+.breadcrumb-item a {
+  color: black; 
+  text-decoration: none;
+}
+
+.breadcrumb-item.active {
+  color: gray; 
+}
+
+/* CustomDataTable.css */
+.nav-tabs {
+  display: flex;
+  border-bottom: 1px solid #ddd;  
+  padding-left: 0;
+  margin-bottom: 0px;
+}
+
+.nav-tabs .nav-item {
+  margin-bottom: -1px; 
+}
+
+.nav-tabs .nav-link {
+  padding: 0.75rem 1.5rem; 
+  border: 1px solid transparent; 
+  border-radius: 8px 8px 0 0; 
+  background-color: #f0f0f0; 
+  color: #555; 
+  font-weight: 600; 
+  transition: background-color 0.3s, color 0.3s, border-color 0.3s; 
+  cursor: pointer;  
+  margin-right: 0.5rem; 
+}
+
+.nav-tabs .nav-link:hover {
+  background-color: #e0e0e0;  
+}
+
+.nav-tabs .nav-link.active {
+  background-color: #fff;  
+  border-color: #007bff; 
+  color: #007bff; 
+  font-weight: 700; 
+}
+
+.tab-content {
+  padding: 1rem; 
+  border: 1px solid #ddd; 
+  border-radius: 0 0 8px 8px; 
+  background-color: #fff; 
+}
+/* CSS for small tabs */
+.small-tabs .nav-link {
+  padding: 0.5rem 0.5rem; /* Adjust padding for smaller tabs */
+  font-size: 0.875rem;     /* Smaller font size */
+  border-radius: 0.2rem;   /* Optional: Rounded corners */
+}
+
+.small-tabs .nav-tabs {
+  margin-bottom: 1rem; /* Adjust tab container spacing */
+}
+
+.small-tab .nav-item {
+  margin-right: 5px; /* Adjust space between tabs */
+}
+.assignment-card {
+  min-height: 300px; 
+}
+.react-datepicker-wrapper {
+  width: 100% !important; /* Ensure it takes up 100% width */
+}
+ 
+ 
+
+
+ 

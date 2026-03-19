@@ -1,0 +1,11 @@
+.asset-list-container {
+  min-height: 100vh;
+}
+
+.asset-table {
+  font-size: 0.9rem;
+}
+
+.asset-assignee {
+  font-size: 0.75rem;
+}

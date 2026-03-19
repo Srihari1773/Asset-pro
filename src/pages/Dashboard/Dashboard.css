@@ -1,0 +1,25 @@
+.dashboard-container {
+  min-height: 100vh;
+}
+
+.donut-chart-container {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  position: relative;
+  margin-top: 10px;
+}
+
+.donut-chart-inner {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  position: absolute;
+  top: 30px;
+  left: 30px;
+}
+
+.chart-legend-color {
+  width: 12px;
+  height: 12px;
+}

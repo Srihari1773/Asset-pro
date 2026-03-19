@@ -1,0 +1,50 @@
+.login-container {
+  max-width: 1000px;
+  width: 90%;
+  overflow: hidden;
+}
+
+.login-btn {
+  background-color: #4F46E5;
+  border-color: #4F46E5;
+  border-radius: 8px;
+}
+
+.login-btn:hover {
+  background-color: #4338ca;
+  border-color: #4338ca;
+}
+
+.login-demo-title {
+  font-size: 0.9rem;
+}
+
+.login-demo-text {
+  font-size: 0.8rem;
+}
+
+.demo-btn-admin {
+  background-color: #FFF5F5 !important;
+  color: #D97706 !important;
+  border-color: #FDE68A !important;
+}
+
+.demo-btn-manager {
+  background-color: #EFF6FF !important;
+  color: #2563EB !important;
+  border-color: #BFDBFE !important;
+}
+
+.demo-btn-employee {
+  background-color: #F0FDF4 !important;
+  color: #16A34A !important;
+  border-color: #BBF7D0 !important;
+}
+
+.login-branding {
+  background-color: #4F46E5;
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}
